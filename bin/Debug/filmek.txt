@@ -1,0 +1,6 @@
+Cim;Rendezo;Mufaj;Ev;Ertekeles
+Interstellar;Christopher Nolan;Sci-Fi;2014;8,7
+Titanic;James Cameron;Romantikus;1997;7,9
+Avatar;James Cameron;Sci-Fi;2009;7,8
+Joker;Todd Phillips;Drama;2019;8,4
+Gladiator;Ridley Scott;Akcio;2000;8,5
